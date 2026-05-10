@@ -1,0 +1,16 @@
+[project]
+name = "pyx-todo"
+version = "0.1.0"
+description = "A basic FastAPI app using pyx for server-rendered HTML"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+    "pyx @ git+https://github.com/timjonez/pyx.git@781eb95b82cdd4a92d8f6afd924b8029439e38e0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.uv]
